@@ -1,1 +1,1 @@
-[hodor-lang.org](http://hodor-lang.org)
+For more information please visit [hodor-lang.org](http://hodor-lang.org). © 2015 Hodor.
